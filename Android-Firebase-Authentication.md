@@ -35,8 +35,8 @@
 ## Additional notes
 Developers will need both the google-services.json and the keystore in the right directories in their project files for the build to work properly.
 
-google-services.json goes in MyAndroidApplication/app/
+google-services.json goes in MyAndroidApplication/app/  
 The keystore file goes in MyAndroidApplication/
 
-The google-services.json file can be downloaded at any time from the Firebase console
+The google-services.json file can be downloaded at any time from the Firebase console  
 The keystore file must be distributed to each developer.
