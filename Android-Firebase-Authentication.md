@@ -12,7 +12,7 @@
 1. Take note of the SHA1 that is displayed as part of the gradle signing report at the bottom of the screen in the Run tab
 
 ## Create android project in firebase console
-1. Go to the [Firebase console](console.firebase.google.com)
+1. Go to the [Firebase console](https://console.firebase.google.com)
 1. Create an account and sign in
 1. Create a new project
 1. Choose the option to add firebase to your android app
