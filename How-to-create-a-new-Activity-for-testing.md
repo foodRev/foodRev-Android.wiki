@@ -46,6 +46,8 @@ Add entry to:
 </menu>
 ```
 
+add activity intent to `MainActivity.java`
+
 ```java
 public boolean onNavigationItemSelected(MenuItem item) {
         // Handle navigation view item clicks here.
