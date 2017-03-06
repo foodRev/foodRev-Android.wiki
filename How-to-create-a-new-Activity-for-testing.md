@@ -8,7 +8,7 @@
 
 ### Adding a NavBar entry to the Main Activity Page:
 
-#### Step 1: Add entry to:
+#### Step 1 of 2: Add entry to:
 
 `activity_main_drawer.xml` in the layout folder
 
@@ -46,7 +46,7 @@
 </menu>
 ```
 
-#### Step 2: add activity intent to `MainActivity.java`
+#### Step 2 of 2: add activity intent to `MainActivity.java`
 
 ```java
 public boolean onNavigationItemSelected(MenuItem item) {
