@@ -1,3 +1,12 @@
+## Steps:
+
+1. add activity to 'rapid prototype' under presentation
+2. adding navbar entry to main activity page for prototyping
+
+# Add activity to the 'RapidPrototype' directory 
+
+# Adding a NavBar entry to the Main Activity Page:
+
 ```java
 public boolean onNavigationItemSelected(MenuItem item) {
         // Handle navigation view item clicks here.
