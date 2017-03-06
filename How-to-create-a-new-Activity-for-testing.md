@@ -3,12 +3,12 @@
 1. add activity to 'rapid prototype' under presentation
 2. adding navbar entry to main activity page for prototyping
 
-# Add activity to the 'RapidPrototype' directory 
+### Add activity to the 'RapidPrototype' directory 
 
 
-# Adding a NavBar entry to the Main Activity Page:
+### Adding a NavBar entry to the Main Activity Page:
 
-Add entry to:
+#### Step 1: Add entry to:
 
 `activity_main_drawer.xml` in the layout folder
 
@@ -46,7 +46,7 @@ Add entry to:
 </menu>
 ```
 
-add activity intent to `MainActivity.java`
+#### Step 2: add activity intent to `MainActivity.java`
 
 ```java
 public boolean onNavigationItemSelected(MenuItem item) {
