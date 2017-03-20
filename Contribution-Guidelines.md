@@ -19,4 +19,4 @@ Please use the fork, pull-request workflow.
 
 ### Append short 2-5-ish word summary of branch
 - ft-androidhacker-dispatch-management-activity
-- ch-andoridhacker-reorganize-MainActivity-for-readability
+- ch-androidhacker-reorganize-MainActivity-for-readability
