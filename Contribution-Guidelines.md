@@ -3,7 +3,7 @@
 Please use the fork, pull-request workflow.
 
 - the `release` branch is only for stable releases, will not contain latest code
-- fork from master and create feature branch from master 
+- fork from `master` and create feature branch from `master`
 - please follow feature naming conventions below:
 
 ## Branch naming conventions:
