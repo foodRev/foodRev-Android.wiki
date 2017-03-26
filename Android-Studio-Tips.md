@@ -58,4 +58,10 @@ likewise if you have an array then:
 `mArray.fori` + `Tab` will create a loop through that list
 
 
+# Create local variable 
 
+`Cntl + alt + V`
+
+# Create class level variable
+
+`Cntl + alt + F`
