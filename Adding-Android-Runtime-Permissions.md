@@ -18,7 +18,7 @@ Below are high-level notes on how "requestGpsLocation()" -- which requires user'
 
 5. add annotation 
 
-@SuppressWarnings({"MissingPermission"})
+`@SuppressWarnings({"MissingPermission"})`
 
 above the "requestGpsLocation()" method as permissions are now added in their entirety, and we can safely suppress the missing-permissions-check warning.
 
